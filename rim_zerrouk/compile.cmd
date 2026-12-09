@@ -1,0 +1,1 @@
+gcc -std=c11 -Wall -Wextra -pedantic main.c pokemon.c -o main.exe
