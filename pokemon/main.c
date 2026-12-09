@@ -1,0 +1,30 @@
+#include "pokemon.h"
+
+#include <stdlib.h>
+#include <time.h>
+
+int main(void) 
+{
+
+    srand(time(NULL));
+
+    Pokemon * p1 = create("Pikachu");
+    Pokemon * p2 = create("Salameche");
+
+    if (p1 == NULL || p2 == NULL) 
+    {
+        destroy(p1);
+        destroy(p2);
+        return 1;
+    }
+
+    show(p1);
+    show(p2);
+
+    fight(p1, p2);
+
+    destroy(p1);
+    destroy(p2);
+
+    return 0;
+}
