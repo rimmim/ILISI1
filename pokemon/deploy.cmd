@@ -1,4 +1,1 @@
-#!/bin/sh
-
-cd "$(dirname "$0")" || exit 1
-cp main.c pokemon.h pokemon.o deploy/
+cp main.c pokemon.h pokemon.o compile.cmd run.cmd deploy/
