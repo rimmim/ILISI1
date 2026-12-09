@@ -14,6 +14,7 @@ void init(Pokemon * p, char * name)
 
     strcpy(p->name, name);
     p->show = show;
+    p->attack = attack;
     p->pv = 100;
 }
 

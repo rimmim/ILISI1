@@ -16,6 +16,7 @@
                 "cwd": "${fileDirname}"
             },
             "problemMatcher": [
+                "$gcc"
             ],
             "group": {
                 "kind": "build",

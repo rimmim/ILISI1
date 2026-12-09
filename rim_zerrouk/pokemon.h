@@ -6,6 +6,7 @@ typedef struct Pokemon
     char * name;
     int pv;
     void (*show)(struct Pokemon *);
+    void (*attack)(struct Pokemon *, struct Pokemon *);
 } Pokemon;
 
 void init(Pokemon * p, char * name);
