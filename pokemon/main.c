@@ -24,7 +24,10 @@ int main(void)
     fight(p1, p2);
 
     destroy(p1);
+    p1 = NULL;
+
     destroy(p2);
+    p2 = NULL;
 
     return 0;
 }
